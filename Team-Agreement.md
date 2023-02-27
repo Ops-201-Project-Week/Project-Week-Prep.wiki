@@ -1,4 +1,3 @@
-# **Team Agreement**
 
 ## **Cooperation Plan**
 
